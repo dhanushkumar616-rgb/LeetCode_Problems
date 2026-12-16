@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 | [1929-concatenation-of-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1929-concatenation-of-array) |
 ## Binary Search
@@ -24,4 +25,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1929-concatenation-of-array) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
