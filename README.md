@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
 ## Trie
@@ -77,5 +78,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0143-reorder-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
