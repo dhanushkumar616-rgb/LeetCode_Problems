@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0027-remove-element) |
 | [0049-group-anagrams](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 | [1929-concatenation-of-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1929-concatenation-of-array) |
@@ -32,12 +33,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
 ## String
@@ -54,4 +57,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0027-remove-element) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
