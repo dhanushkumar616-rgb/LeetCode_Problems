@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
+| [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
 | [1046-last-stone-weight](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1046-last-stone-weight) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1929-concatenation-of-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1929-concatenation-of-array) |
@@ -202,4 +203,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Greedy
+|  |
+| ------- |
+| [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
 <!---LeetCode Topics End-->
