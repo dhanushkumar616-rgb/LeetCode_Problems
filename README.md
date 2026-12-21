@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1046-last-stone-weight) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1929-concatenation-of-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1929-concatenation-of-array) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 ## String
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -166,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1046-last-stone-weight) |
 ## Data Stream
 |  |
@@ -207,4 +211,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
