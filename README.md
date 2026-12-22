@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0228-summary-ranges) |
 | [0283-move-zeroes](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 ## Linked List
 |  |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sorting
 |  |
 | ------- |
@@ -62,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 ## String
 |  |
@@ -86,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0143-reorder-list) |
 | [0283-move-zeroes](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0344-reverse-string) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
