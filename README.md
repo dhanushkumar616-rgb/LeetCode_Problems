@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0049-group-anagrams) |
 | [0168-excel-sheet-column-title](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
