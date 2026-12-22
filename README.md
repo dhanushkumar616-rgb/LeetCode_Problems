@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0049-group-anagrams) |
 | [0168-excel-sheet-column-title](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Dynamic Programming
 |  |
