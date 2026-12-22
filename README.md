@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0228-summary-ranges) |
+| [0283-move-zeroes](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0027-remove-element) |
 | [0143-reorder-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0143-reorder-list) |
+| [0283-move-zeroes](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
