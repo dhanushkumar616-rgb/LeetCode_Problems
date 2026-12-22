@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0021-merge-two-sorted-lists) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0143-reorder-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0206-reverse-linked-list) |
 ## Recursion
