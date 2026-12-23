@@ -1,10 +1,10 @@
 class Solution:
     def canConstruct(self, ransomNote: str, magazine: str) -> bool:
-        s=list(magazine)
-        l=list(ransomNote)
-        for i in l:
-            if i in s:
-                s.remove(i)
-            else:
+        if len(ransomNote) > len(magazine):
+            return False
+            
+        for letter in set(ransomNote):
+            if magazine.count(letter) < ransomNote.count(letter):
                 return False
+                
         return True
