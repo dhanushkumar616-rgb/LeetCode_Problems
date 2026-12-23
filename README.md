@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0143-reorder-list) |
 | [0283-move-zeroes](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
