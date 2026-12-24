@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
@@ -232,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0171-excel-sheet-column-number) |
+| [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Dynamic Programming
 |  |
