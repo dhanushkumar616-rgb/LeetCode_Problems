@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0485-max-consecutive-ones) |
+| [0561-array-partition](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0561-array-partition) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 ## String
 |  |
@@ -270,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0561-array-partition) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
 ## Merge Sort
 |  |
@@ -286,5 +289,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
