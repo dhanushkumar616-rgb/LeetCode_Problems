@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0543-diameter-of-binary-tree) |
+| [1192-critical-connections-in-a-network](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1192-critical-connections-in-a-network) |
 ## Binary Tree
 |  |
 | ------- |
@@ -301,4 +302,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0561-array-partition](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0561-array-partition) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1192-critical-connections-in-a-network) |
+## Biconnected Component
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1192-critical-connections-in-a-network) |
+## Bridge (Graph)
+|  |
+| ------- |
+| [1192-critical-connections-in-a-network](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1192-critical-connections-in-a-network) |
 <!---LeetCode Topics End-->
