@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -324,4 +326,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0202-happy-number) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
