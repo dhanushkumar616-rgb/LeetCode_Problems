@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0231-power-of-two) |
 ## Simulation
 |  |
 | ------- |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0231-power-of-two) |
 | [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0136-single-number) |
+| [0231-power-of-two](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
