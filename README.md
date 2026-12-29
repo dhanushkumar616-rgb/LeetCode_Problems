@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0704-binary-search) |
+| [0724-find-pivot-index](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0724-find-pivot-index) |
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
@@ -357,4 +358,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0292-nim-game) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
