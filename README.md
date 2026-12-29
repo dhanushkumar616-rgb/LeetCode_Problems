@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0766-toeplitz-matrix](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
 | [0812-largest-triangle-area](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0812-largest-triangle-area) |
+| [0821-shortest-distance-to-a-character](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0821-shortest-distance-to-a-character) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1046-last-stone-weight) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
+| [0821-shortest-distance-to-a-character](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0821-shortest-distance-to-a-character) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0392-is-subsequence) |
+| [0821-shortest-distance-to-a-character](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0821-shortest-distance-to-a-character) |
 | [1768-merge-strings-alternately](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1768-merge-strings-alternately) |
 ## Divide and Conquer
 |  |
