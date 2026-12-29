@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0766-toeplitz-matrix](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1046-last-stone-weight) |
@@ -366,4 +367,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0724-find-pivot-index](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0724-find-pivot-index) |
+## Matrix
+|  |
+| ------- |
+| [0766-toeplitz-matrix](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
 <!---LeetCode Topics End-->
