@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0766-toeplitz-matrix](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
+| [0812-largest-triangle-area](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0812-largest-triangle-area) |
 | [0860-lemonade-change](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1046-last-stone-weight) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0812-largest-triangle-area](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0812-largest-triangle-area) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Dynamic Programming
 |  |
@@ -371,4 +373,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0766-toeplitz-matrix) |
+## Geometry
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0812-largest-triangle-area) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
