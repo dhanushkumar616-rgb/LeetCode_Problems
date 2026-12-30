@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0404-sum-of-left-leaves) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Depth-First Search
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0404-sum-of-left-leaves) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0543-diameter-of-binary-tree) |
 | [1192-critical-connections-in-a-network](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/1192-critical-connections-in-a-network) |
 ## Binary Tree
@@ -229,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0404-sum-of-left-leaves) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Breadth-First Search
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0404-sum-of-left-leaves) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 ## DP on Trees
 |  |
 | ------- |
@@ -249,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/dhanushkumar616-rgb/LeetCode_Problems/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Heap (Priority Queue)
 |  |
